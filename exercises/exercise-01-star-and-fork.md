@@ -57,15 +57,15 @@ Copy and complete the following:
 
 ## Student Information
 
-- Name:
-- Matric Number:
-- Section:
-- GitHub Username:
+- Name: MOHAMAD SIRAJUDDIN HUSSIE BIN ALMINRAZ
+- Matric Number: A26CS0447
+- Section: SECTIN 02
+- GitHub Username: sirajuddinhussien
 
 ## Repository Evidence
 
 - Official repository: https://github.com/drshahizan/scst1133
-- My fork:
+- My fork: https://github.com/sirajuddinhussien/scst1133
 
 ## Star Evidence
 
