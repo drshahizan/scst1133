@@ -57,10 +57,10 @@ profile.png
 
 | Item | Details |
 |---|---|
-| Name | Your name |
-| Matric Number | Your matric number |
-| Section | Your section |
-| GitHub Username | Your username |
+| Name | MOHAMAD SIRAJUDDIN HUSSIEN BIN ALMINRAZ |
+| Matric Number | A26CS0447 |
+| Section | SECTION 02 |
+| GitHub Username | sirajuddinhussien |
 
 ## About This Exercise
 
@@ -165,16 +165,21 @@ Your `hello-world.md` must include:
 ## Reflection Questions
 
 1. What is Markdown?
+- basically a file that may be used to include many elements like code blocks, informations etc in the same file.
 2. Why is Markdown widely used on GitHub?
+- its simple and easy to use
 3. What is the difference between inline code and a code block?
+- difference in syntax, inline code collapses into a single line while code block preserves multiple lines
 4. Why should images use meaningful alternative text?
+- for accessibility and for fallback in case the image is broken, readers may still understand the context
 5. How can Markdown improve project documentation?
+- its clear, structured and friendly. easy to use because its a p
 
 ## Completion Checklist
 
-- [ ] I created `exercise-03/hello-world.md`.
-- [ ] I used all required Markdown elements.
-- [ ] I uploaded a local image.
-- [ ] I checked that the image and links work.
-- [ ] I previewed the document before committing.
-- [ ] I included a reflection.
+- [x] I created `exercise-03/hello-world.md`.
+- [x] I used all required Markdown elements.
+- [x] I uploaded a local image.
+- [x] I checked that the image and links work.
+- [x] I previewed the document before committing.
+- [x] I included a reflection.
